@@ -5863,7 +5863,6 @@ net-dns/knot:xdp - Enable eXpress Data Path
 net-dns/knot-resolver:dnstap - Build dnstap binary logging module
 net-dns/knot-resolver:kresc - Build (experimental) command-line client
 net-dns/knot-resolver:legacy - Install legacy files only and run kresd directly as in 5.x
-net-dns/knot-resolver:manager - Manager is a user-friendly interface and a component handling rolling restarts, config update logic and more
 net-dns/knot-resolver:nghttp2 - DNS-over-HTTPS support
 net-dns/knot-resolver:quic - DNS-over-QUIC support
 net-dns/knot-resolver:xdp - Enable eXpress Data Path
@@ -6299,6 +6298,7 @@ net-libs/nodejs:corepack - Enable the experimental corepack package management t
 net-libs/nodejs:inspector - Enable V8 inspector
 net-libs/nodejs:npm - Enable NPM package manager
 net-libs/nodejs:pax-kernel - Enable building under a PaX enabled kernel
+net-libs/nodejs:quic - Enable support for QUIC (RFC 9000); a UDP-based protocol intended to replace TCP
 net-libs/nodejs:snapshot - Enable snapshot creation for faster startup
 net-libs/nodejs:system-icu - Use system dev-libs/icu instead of the bundled version
 net-libs/nodejs:system-ssl - Use system OpenSSL instead of the bundled one
