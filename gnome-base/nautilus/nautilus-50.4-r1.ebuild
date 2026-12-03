@@ -11,7 +11,7 @@ HOMEPAGE="https://apps.gnome.org/Nautilus/"
 LICENSE="GPL-3+ LGPL-2.1+"
 SLOT="0"
 
-KEYWORDS="~amd64 ~arm ~arm64 ~ppc ~riscv ~x86"
+KEYWORDS="amd64 ~arm ~arm64 ~ppc ~riscv ~x86"
 
 IUSE="+cloudproviders gtk-doc gnome +gstreamer +introspection +previewer selinux"
 REQUIRED_USE="gtk-doc? ( introspection )"
@@ -61,6 +61,7 @@ PDEPEND="
 
 PATCHES=(
 	"${FILESDIR}"/43.0-optional-gstreamer.patch # Allow controlling audio-video-properties build
+	"${FILESDIR}"/${PN}-50.4-test-thumbnails.patch
 )
 
 src_prepare() {
