@@ -144,8 +144,6 @@ pkg_setup() {
 }
 
 src_configure() {
-	use elibc_musl && use dvd && append-lfs-flags #987799
-
 	if use !debug; then
 		if use test; then
 			einfo "Skipping -DNDEBUG due to USE=test"

@@ -16,12 +16,7 @@ LICENSE="MIT"
 SLOT="0/${PV}"
 KEYWORDS="~amd64 ~arm64"
 IUSE="only-c-locale test"
-# Still needs network: bug #947759, bug #987697
-RESTRICT="!test? ( test ) test"
-
-PATCHES=(
-	"${FILESDIR}"/${PN}-3.0.6_remove-failing-tests.patch
-)
+RESTRICT="!test? ( test )"
 
 src_unpack() {
 	unpack ${P}.gh.tar.gz
