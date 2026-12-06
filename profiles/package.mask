@@ -36,10 +36,6 @@
 
 #--- END OF EXAMPLES ---
 
-# M. Muddassar Sarfraz <zyx@envs.net> (2026-12-03)
-# CVE infested versions but the last ones that still work on big endian
-<net-libs/webkit-gtk-2.54.0
-
 # David Seifert <soap@gentoo.org> (2026-11-30)
 # Lots of code issues, upstream mostly in maintenance mode, even
 # updating to 2.3.10 would require adding a bunch of dependencies
@@ -127,6 +123,51 @@ dev-ruby/io-event:1.1
 dev-ruby/rantly:2
 net-misc/mikutter
 
+# Michael Orlitzky <mjo@gentoo.org> (2026-10-24)
+# dev-php packages that were added to support composer, phpunit,
+# etc. and are now abandoned. All are outdated and several have known
+# security issues. Removal on 2026-12-01 if no one complains.
+dev-php/File_Iterator
+dev-php/SabreAMF
+dev-php/Text_Template
+dev-php/ca-bundle
+dev-php/cli-prompt
+dev-php/doctrine
+dev-php/doctrine-instantiator
+dev-php/fedora-autoloader
+dev-php/jsonlint
+dev-php/json-schema
+dev-php/metadata-minifier
+dev-php/mmslib
+dev-php/myclabs-deepcopy
+dev-php/nikic-php-parser
+dev-php/phar-io-manifest
+dev-php/phar-io-version
+dev-php/phar-utils
+dev-php/psr-log
+dev-php/reactphp-promise
+dev-php/sebastian-code-unit-reverse-lookup
+dev-php/sebastian-complexity
+dev-php/sebastian-diff
+dev-php/sebastian-environment
+dev-php/sebastian-lines-of-code
+dev-php/sebastian-resource-operations
+dev-php/sebastian-type
+dev-php/sebastian-version
+dev-php/semver
+dev-php/spdx-licenses
+dev-php/symfony-filesystem
+dev-php/symfony-finder
+dev-php/symfony-process
+dev-php/theseer-Autoload
+dev-php/theseer-DirectoryScanner
+dev-php/theseer-tokenizer
+dev-php/twig
+dev-php/webmozart-assert
+dev-php/xdebug-handler
+dev-php/zetacomponents-Base
+dev-php/zetacomponents-ConsoleTools
+
 # Sam James <sam@gentoo.org> (2026-10-20)
 # Breaks one of its major reverse dependencies, so mask for now as nothing
 # needs a newer version yet (bug #984580).
@@ -146,6 +187,48 @@ dev-lang/tuprolog
 # See also: https://wiki.gentoo.org/wiki/Network_Time_Protocol
 # Removal on 2027-01-04. Bug #962880, and many more.
 net-misc/ntp
+
+# Ionen Wolkens <ionen@gentoo.org> (2026-10-01)
+# Masked for testing the new .0 version and leave time for packages
+# to catch up on support. Will likely be kept masked until 6.12.1
+# is released unless there is a notable reason to need this earlier.
+#
+# If wanted, feel welcome to add `dev-qt/*:6/6.12.0` to package.unmask
+# and report issues.
+=dev-python/pyside-6.12.0*
+=dev-qt/qt-docs-6.12.0*
+=dev-qt/qt3d-6.12.0*
+=dev-qt/qt5compat-6.12.0*
+=dev-qt/qtbase-6.12.0*
+=dev-qt/qtcharts-6.12.0*
+=dev-qt/qtconnectivity-6.12.0*
+=dev-qt/qtdeclarative-6.12.0*
+=dev-qt/qtgraphs-6.12.0*
+=dev-qt/qthttpserver-6.12.0*
+=dev-qt/qtimageformats-6.12.0*
+=dev-qt/qtlanguageserver-6.12.0*
+=dev-qt/qtlocation-6.12.0*
+=dev-qt/qtmultimedia-6.12.0*
+=dev-qt/qtnetworkauth-6.12.0*
+=dev-qt/qtpositioning-6.12.0*
+=dev-qt/qtquick3d-6.12.0*
+=dev-qt/qtquicktimeline-6.12.0*
+=dev-qt/qtremoteobjects-6.12.0*
+=dev-qt/qtscxml-6.12.0*
+=dev-qt/qtsensors-6.12.0*
+=dev-qt/qtserialbus-6.12.0*
+=dev-qt/qtserialport-6.12.0*
+=dev-qt/qtshadertools-6.12.0*
+=dev-qt/qtspeech-6.12.0*
+=dev-qt/qtsvg-6.12.0*
+=dev-qt/qttasktree-6.12.0*
+=dev-qt/qttools-6.12.0*
+=dev-qt/qttranslations-6.12.0*
+=dev-qt/qtvirtualkeyboard-6.12.0*
+=dev-qt/qtwayland-6.12.0*
+=dev-qt/qtwebchannel-6.12.0*
+=dev-qt/qtwebsockets-6.12.0*
+=dev-qt/qtwebview-6.12.0*
 
 # Viorel Munteanu <ceamac@gentoo.org> (2026-09-27)
 # Drupal 11.2.x is EOL, no longer receives security updates.
