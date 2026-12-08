@@ -1022,6 +1022,7 @@ app-misc/ola:ftdi - Support FTDI devices
 app-misc/ola:http - Enable built-in Web UI
 app-misc/ola:rdm-tests - Install RDM responder tests
 app-misc/openrgb:hotplug - Use dev-libs/hidapi-hotplug instead of dev-libs/hidapi.
+app-misc/opentmux:kitty - Enable Kitty graphics support
 app-misc/opentmux:sixel - Enable sixel support
 app-misc/opentmux:utempter - Include libutempter support
 app-misc/pax-utils:python - Install a more powerful/faster version of lddtree
@@ -6555,7 +6556,9 @@ net-misc/freerdp:camera - Enable camera support
 net-misc/freerdp:client - Build client binaries
 net-misc/freerdp:fuse - Clipboard with FUSE file copy support
 net-misc/freerdp:openh264 - Enable H.264 support using media-libs/openh264
+net-misc/freerdp:remoteguard - Enable Authentication redirection Virtual Channel Extension
 net-misc/freerdp:server - Build server binaries
+net-misc/freerdp:webauthn - Enable WebAuthn Virtual Channel Extension
 net-misc/freerdp:winpr-tools - Build WinPR helper binaries
 net-misc/frr:fpm - Enable Forwarding Plane Manager support
 net-misc/frr:grpc - Enable gRPC plugin
