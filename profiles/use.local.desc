@@ -408,6 +408,7 @@ app-crypt/gnupg:wks-server - Install the wks-server
 app-crypt/gnupg-pkcs11-scd:proxy - Build the gnupg-pkcs11-scd-prox
 app-crypt/gpgme:common-lisp - Install common-lisp files
 app-crypt/hashcat:brain - Enable the hashcat brain
+app-crypt/hashcat:rar - Build the bundled non-free unRAR, which hash-mode 23800 (RAR3-p) needs before version 8.0
 app-crypt/heimdal:hdb-ldap - Adds support for LDAP as a database backend
 app-crypt/heimdal:lmdb - Add support for using dev-db/lmdb for lookup tables
 app-crypt/heimdal:otp - Adds support for one-time passwords
@@ -1039,7 +1040,6 @@ app-misc/screen:utempter - Enable support for sys-libs/libutempter
 app-misc/sphinx:id64 - use 64-bit document and word IDs
 app-misc/sphinx:mariadb - Add mariadb database support
 app-misc/sphinx:stemmer - Enable language stemming support
-app-misc/task:sync - Enable "task sync" support
 app-misc/tinysparql:localsearch - Install the app-misc/localsearch package for actual data mining support for tinysparql
 app-misc/tinysparql:stemmer - Add word stemming via dev-libs/snowball-stemmer.
 app-misc/tmux:sixel - Enable sixel support
