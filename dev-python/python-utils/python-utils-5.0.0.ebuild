@@ -22,6 +22,11 @@ KEYWORDS="~amd64 ~arm64 ~x86"
 RDEPEND="
 	dev-python/typing-extensions[${PYTHON_USEDEP}]
 "
+BDEPEND="
+	test? (
+		dev-python/loguru[${PYTHON_USEDEP}]
+	)
+"
 
 EPYTEST_PLUGINS=( pytest-asyncio )
 distutils_enable_tests pytest
