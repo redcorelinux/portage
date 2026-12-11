@@ -36,6 +36,23 @@
 
 #--- END OF EXAMPLES ---
 
+# Mike Pagano <mpagano@gentoo.org> (2026-12-11)
+# With the removal of old versions of b4, no package
+# remains that depends on this package.
+# Removal on 2027-01-11. Bug #988279 .
+dev-vcs/git-filter-repo
+
+# Michał Górny <mgorny@gentoo.org> (2026-12-10)
+# Mask dev-python/orjson and its reverse dependencies due to severe RCE
+# combined with extremely unprofessional upstream (lack of) response.
+# Includes reverse dependencies, pending their conversion to use another
+# JSON library (or the built-in Python json module).
+# Removal on 2027-01-09.  Bug #988247.
+app-misc/gramps
+app-misc/koleo-cli
+dev-python/orjson
+<sys-process/glances-4.3.1-r1
+
 # Michał Górny <mgorny@gentoo.org> (2026-12-10)
 # Polars were added to Gentoo as an experiment.  However, this package
 # is practically unmaintainable.  The runtime takes forever to build, we
@@ -117,10 +134,6 @@ x11-themes/gentoo-artwork
 # Regressions causing test failures:
 # https://github.com/gorakhargosh/watchdog/issues/1432
 =dev-python/watchdog-7.1.0
-
-# Ulrich Müller <ulm@gentoo.org> (2026-11-08)
-# Pretest versions, masked for testing.
-<app-editors/emacs-31.1.9999:31-vcs
 
 # Michał Górny <mgorny@gentoo.org> (2026-11-03)
 # Low quality, unmaintained package.  No revdeps.
