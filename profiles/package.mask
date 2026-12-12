@@ -36,12 +36,6 @@
 
 #--- END OF EXAMPLES ---
 
-# Mike Pagano <mpagano@gentoo.org> (2026-12-11)
-# With the removal of old versions of b4, no package
-# remains that depends on this package.
-# Removal on 2027-01-11. Bug #988279 .
-dev-vcs/git-filter-repo
-
 # Michał Górny <mgorny@gentoo.org> (2026-12-10)
 # Mask dev-python/orjson and its reverse dependencies due to severe RCE
 # combined with extremely unprofessional upstream (lack of) response.
@@ -139,11 +133,6 @@ x11-themes/gentoo-artwork
 # Low quality, unmaintained package.  No revdeps.
 # Removal on 2026-12-03.  Bug #985546.
 dev-cpp/libjson-rpc-cpp
-
-# James Le Cuirot <chewi@gentoo.org> (2026-10-30)
-# This version is widely reported to be broken. Upstream has been silent on the
-# issue. Bug #983634.
-=media-video/makemkv-2.0.0
 
 # Alfred Wingate <parona@protonmail.com> (2026-10-25)
 # Ruby 3.2 is no longer supported upstream and will no longer
