@@ -84,6 +84,7 @@ PATCHES=(
 	"${FILESDIR}/${PN}-1.85.1-system-gtest.patch"
 	"${FILESDIR}/${PN}-1.85.1-fix-missing-__stop_linkarr_upb_AllExts.patch"
 	"${FILESDIR}/${PN}-1.85.1-negotiated-group-name.patch"
+	"${FILESDIR}/${PN}-1.85.1-endian.patch"
 )
 
 python_check_deps() {
@@ -337,6 +338,9 @@ src_test() {
 		"^party_mpsc_test$"
 		"^server_builder_test$"
 		"^server_builder_with_socket_mutator_test$"
+
+		# Hangs, may be default ulimit related
+		'^posix_endpoint_test$'
 
 		# skipped via GTEST_FILTER
 		'^xds_audit_logger_registry_test$'

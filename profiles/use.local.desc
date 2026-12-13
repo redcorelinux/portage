@@ -1532,7 +1532,6 @@ dev-debug/drgn:debuginfod - Enable debuginfod support.
 dev-debug/drgn:json - Use dev-libs/json-c for app-emulation/qemu debugging over the QEMU Machine Protocol (QMP).
 dev-debug/drgn:lzma - Support XZ-compressed debug information (MiniDebugInfo).
 dev-debug/dtrace:test-install - Install the testsuite for manual use. It is not suitable for automatic execution within the ebuild because it requires root privileges. BTF must be available for the running kernel at build-time with this flag.
-dev-debug/gdb:babeltrace - Enable dev-util/babeltrace support
 dev-debug/gdb:cet - Enable Intel Control-flow Enforcement Technology.
 dev-debug/gdb:debuginfod - Enable debuginfod support via dev-libs/elfutils libdebuginfod
 dev-debug/gdb:lzma - Support lzma compression in ELF debug info
@@ -8179,7 +8178,6 @@ sys-apps/superdiag:usb - Install all files, which are needed for an installation
 sys-apps/systemd:audit - Enable support for sys-process/audit
 sys-apps/systemd:boot - Enable EFI boot manager and stub loader
 sys-apps/systemd:bpf - Enable BPF support for sandboxing and firewalling.
-sys-apps/systemd:cgroup-hybrid - Default to hybrid (legacy) cgroup hierarchy instead of unified (modern).
 sys-apps/systemd:cryptsetup - Enable cryptsetup tools (includes unit generator for crypttab)
 sys-apps/systemd:curl - Enable libcurl (required by several features)
 sys-apps/systemd:dns-over-tls - Enable DNS-over-TLS support
@@ -8187,7 +8185,6 @@ sys-apps/systemd:elfutils - Enable coredump stacktraces in the journal
 sys-apps/systemd:fido2 - Enable FIDO2 support
 sys-apps/systemd:gcrypt - Enable use of dev-libs/libgcrypt for various features
 sys-apps/systemd:homed - Enable portable home directories
-sys-apps/systemd:http - Enable embedded HTTP server in journald
 sys-apps/systemd:imds - Enable IMDS (Instance Metadata Service)
 sys-apps/systemd:importd - Enable import daemon
 sys-apps/systemd:kernel-install - Enable kernel-install
