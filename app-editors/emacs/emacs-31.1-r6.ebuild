@@ -36,7 +36,7 @@ else
 	PATCHES=("${WORKDIR}/patch")
 	SLOT="${PV%%.*}"
 	[[ ${PV} == *.*.* ]] && SLOT+="-vcs"
-	KEYWORDS="~alpha ~amd64 ~arm arm64 ~hppa ~loong ~m68k ~mips ppc ~ppc64 ~riscv ~sparc ~x86 ~x64-macos"
+	KEYWORDS="~alpha amd64 ~arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~sparc ~x86 ~x64-macos"
 fi
 
 DESCRIPTION="The advanced, extensible, customizable, self-documenting editor"
@@ -476,6 +476,10 @@ src_test() {
 		# Reason: tests not backported #981157
 		# tramp-test41-special-characters
 		%lisp/net/tramp-tests.el
+
+		# Reason: 1900-01-01 is not representable in 32-bit time_t
+		# icalendar-test-recur-tz-observance-on
+		%lisp/calendar/icalendar-recur-tests.el
 	)
 	use threads || exclude_tests+=(
 			%src/emacs-module-tests.el

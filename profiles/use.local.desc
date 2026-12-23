@@ -507,8 +507,6 @@ app-editors/emacs:xwidgets - Enable use of GTK widgets in Emacs buffers (require
 app-editors/enter-tex:latexmk - Install dev-tex/latexmk (used by default for the build tools)
 app-editors/fe:sendmail - Send mail after editor abend
 app-editors/featherpad:X - Link application against X11 libraries which adds support for virtual desktop awareness and tab DND
-app-editors/gedit-plugins:charmap - Insert special characters just by clicking on them
-app-editors/gedit-plugins:terminal - Embed a terminal in the bottom pane
 app-editors/gnome-text-editor:editorconfig - Use EditorConfig for file settings
 app-editors/gvim:crypt - Use dev-libs/libsodium for crypto support
 app-editors/gvim:cscope - Enable cscope interface
@@ -4951,11 +4949,12 @@ media-sound/linuxsampler:lv2 - Add support for Ladspa V2
 media-sound/linuxsampler:sf2 - Add support for SoundFont 2 sound bank files
 media-sound/mangler:espeak - Text to speech engine
 media-sound/mixxx:benchmark - Build and install benchmark binary: mixxx-test --benchmark
-media-sound/mixxx:experimental - Add support for experimental-QML-UI. Available with --new-ui arg
+media-sound/mixxx:experimental - Add experimental QML UI support via the LateNight QML skin (--developer) or the upcoming Mixxx 3.0 UI (--new-ui)
 media-sound/mixxx:keyfinder - Enable musical key detection support via media-libs/libkeyfinder
 media-sound/mixxx:lv2 - Add support for Ladspa V2 via media-libs/lilv
 media-sound/mixxx:midi - Enable MIDI support via media-libs/portmidi
 media-sound/mixxx:modplug - Add libmodplug support
+media-sound/mixxx:pipewire - Enable support for PipeWire audio backend (only via --developer)
 media-sound/mixxx:qtkeychain - Enable Secure credential storage support via dev-libs/qtkeychain
 media-sound/mixxx:rubberband - Enable audio pitch-shifting via media-libs/rubberband
 media-sound/mixxx:shout - Enable broadcasting support via media-libs/libshout
